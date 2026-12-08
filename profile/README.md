@@ -1,0 +1,16 @@
+![Tessera, brick model viewer and editor. Coming soon.](https://raw.githubusercontent.com/tessera-bricks/.github/main/profile/banner.jpg)
+
+## Coming soon
+
+**Tessera** is a suite to view, build, animate and print brick models in the [LDraw](https://www.ldraw.org) format, on the desktop and in the browser. It is written in Rust.
+
+- **View** a model step by step, in a setting, with cameras and a timeline.
+- **Build** a model part by part, from your own stock.
+- **Print** building instructions.
+- **Embed** the viewer in a web page.
+
+The work is in progress and the code is not public yet.
+
+---
+
+<sub>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorise or endorse this project. LDraw™ is a trademark owned and licensed by the Jessiman Estate.</sub>
