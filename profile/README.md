@@ -11,6 +11,10 @@
 
 The work is in progress and the code is not public yet.
 
+## Try the preview
+
+**[tessera-bricks.github.io](https://tessera-bricks.github.io/)**: the viewer running live in your browser. Turn around a model, change its setting, the time of day and the weather, and take it apart.
+
 ---
 
 <sub>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorise or endorse this project. LDraw™ is a trademark owned and licensed by the Jessiman Estate.</sub>
