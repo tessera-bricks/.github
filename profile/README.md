@@ -13,6 +13,8 @@ The work is in progress and the code is not public yet.
 
 ## Try the preview
 
+[![A brick Land Rover Defender in a desert setting. Open the live demo.](https://raw.githubusercontent.com/tessera-bricks/.github/main/profile/demo.jpg)](https://tessera-bricks.github.io/?lang=en)
+
 **[tessera-bricks.github.io](https://tessera-bricks.github.io/)**: the viewer running live in your browser. Turn around a model, change its setting, the time of day and the weather, and take it apart.
 
 ---
